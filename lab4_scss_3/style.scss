@@ -1,0 +1,65 @@
+@mixin gray-block($padding-top: 20px, $padding-bottom: 20px) {
+  background-color: #e1dada;
+  width: 80%;
+  margin: 0 auto;
+  padding: $padding-top 20px $padding-bottom 20px;
+  text-align: center;
+}
+
+@mixin margin-top($size: 20px) {
+  margin-top: $size;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  text-align: center;
+  @include margin-top(0);
+}
+
+.menu {
+  @include gray-block();
+  @include margin-top(20px);
+  
+  a {
+    text-decoration: none;
+    margin: 0 40px;
+    
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.feature {
+  @include gray-block($padding-bottom: 80px);
+  @include margin-top(20px);
+}
+
+.columns {
+  width: 80%;
+  margin: 40px auto 0;
+  display: flex;
+  gap: 40px;
+  
+  .column {
+    @include gray-block($padding-bottom: 100px);
+    flex: 1;
+    margin: 0;
+  }
+}
+
+.copyright {
+  @include gray-block();
+  @include margin-top(20px);
+}

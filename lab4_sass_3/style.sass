@@ -1,0 +1,53 @@
+=gray-block($padding-top: 20px, $padding-bottom: 20px)
+  background-color: #e1dada
+  width: 80%
+  margin: 0 auto
+  padding: $padding-top 20px $padding-bottom 20px
+  text-align: center
+
+=margin-top($size: 20px)
+  margin-top: $size
+
+*
+  margin: 0
+  padding: 0
+  box-sizing: border-box
+
+body
+  font-family: Arial, sans-serif
+  padding: 20px
+
+.logo
+  font-weight: bold
+  text-align: center
+  +margin-top(0)
+
+.menu
+  +gray-block()
+  +margin-top(20px)
+
+  a
+    text-decoration: none
+    margin: 0 40px
+
+    &:hover
+      text-decoration: underline
+
+.feature
+  +gray-block($padding-bottom: 80px)
+  +margin-top(20px)
+
+.columns
+  width: 80%
+  margin: 40px auto 0
+  display: flex
+  gap: 40px
+
+  .column
+    +gray-block($padding-bottom: 100px)
+    flex: 1
+    margin: 0
+
+.copyright
+  +gray-block()
+  +margin-top(20px)

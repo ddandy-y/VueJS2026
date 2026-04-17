@@ -1,0 +1,13 @@
+.number-list
+  list-style: none
+  padding: 0
+  display: flex
+  flex-wrap: wrap
+  gap: 5px
+
+@for $n from 1 through 100
+  .number-list li:nth-child(#{$n})
+    $red: $n
+    $green: 256 - $n
+    $blue: 0
+    color: rgb($red, $green, $blue)

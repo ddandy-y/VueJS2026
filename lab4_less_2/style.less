@@ -1,0 +1,19 @@
+.number-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.generate-colors(@n) when (@n =< 100) {
+  .number-list li:nth-child(@{n}) {
+    @red: @n;
+    @green: 256 - @n;
+    @blue: 0;
+    color: rgb(@red, @green, @blue);
+  }
+  .generate-colors(@n + 1);
+}
+
+.generate-colors(1);
